@@ -1,8 +1,26 @@
+const DEVICON = 'https://raw.githubusercontent.com/devicons/devicon/master/icons';
+const GITHUB_ICON = `${DEVICON}/github/github-original.svg`;
+const DART_ICON = `${DEVICON}/dart/dart-original.svg`;
+
 const curriculum: Curriculum = {
-    name: 'Jota López',
-   description: '+4 años de experiencia como *Desarrollador de Software* con enfoque en *aplicaciones móviles y backend*. Especializado en desarrollo móvil usando tecnologías nativas y frameworks multiplataforma como Flutter. En backend, he trabajado en el diseño y desarrollo de APIs y servicios utilizando *C#, Spring Boot y Node.js*, integrando sistemas, automatizando procesos y construyendo arquitecturas escalables. Presté servicio *militar*, experiencia que fortaleció habilidades como la *disciplina, responsabilidad y trabajo en equipo*.',
+    name: 'Jota E. López Ramírez',
+    seo: {
+        es: {
+            title: 'Jota López | Mobile Developer',
+            description: 'Soy Jota López, desarrollador mobile con más de 4 años de experiencia en Flutter y desarrollo nativo con Kotlin y Swift. En mi portafolio podrás ver mis proyectos, paquetes open source y experiencia laboral.',
+            keywords: 'Desarrollador Mobile, Flutter, Aplicaciones Móviles, Kotlin, Swift, Open Source',
+        },
+        en: {
+            title: 'Jota López | Mobile Developer',
+            description: "I'm Jota López, a mobile developer with over 4 years of experience in Flutter and native development with Kotlin and Swift. In my portfolio you'll find my projects, open source packages and work experience.",
+            keywords: 'Mobile Developer, Flutter, Mobile Applications, Kotlin, Swift, Open Source',
+        },
+    },
+    description: {
+        es: 'Desarrollador Mobile con más de *4 años de experiencia*, enfocado principalmente en *Flutter* para la creación de aplicaciones multiplataforma. Complemento mi experiencia con *Kotlin y Swift* cuando los proyectos requieren soluciones o integraciones nativas. Experiencia trabajando con *APIs REST, geolocalización, servicios en tiempo real* y arquitecturas como *Clean Architecture y MVVM*. Presté servicio militar, experiencia que reforzó mi disciplina y trabajo en equipo.',
+        en: 'Mobile Developer with over *4 years of experience*, focused primarily on *Flutter* for building cross-platform applications. I complement this with *Kotlin and Swift* when projects require native solutions or integrations. Experience working with *REST APIs, geolocation, real-time services* and architectures such as *Clean Architecture and MVVM*. I completed military service, which strengthened my discipline and teamwork.',
+    },
     socialMedia: [
-       
         {
             name: 'LinkedIn',
             icon: '/brand-linkedin.svg',
@@ -18,7 +36,6 @@ const curriculum: Curriculum = {
             icon: '/mail.svg',
             url: 'mailto:jotalopez.dev@gmail.com'
         }
-       
     ],
 
     photo: 'https://avatars.githubusercontent.com/u/102370043?v=4',
@@ -26,154 +43,255 @@ const curriculum: Curriculum = {
     experiences: [
         {
             company: 'inteia',
-            role: 'Mobile Developer',
-            date: 'nov. 2024 - actualidad',
-            description: 'Desarrollo de aplicaciones móviles enfocadas en integración de servicios, geolocalización y arquitecturas escalables. Participación activa en refactorización de código, optimización de rendimiento y mejora continua de la calidad del software.',
+            role: { es: 'Mobile Developer', en: 'Mobile Developer' },
+            date: { es: 'nov. 2024 - actualidad', en: 'Nov 2024 - Present' },
+            description: {
+                es: 'Desarrollo de aplicaciones móviles enfocadas en integración de servicios, geolocalización y arquitecturas escalables. Participación activa en refactorización de código, optimización de rendimiento y mejora continua de la calidad del software.',
+                en: 'Development of mobile applications focused on service integration, geolocation and scalable architectures. Active participation in code refactoring, performance optimization and continuous software quality improvement.',
+            },
             technologies: [
-                { name: 'Dart', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg' },
-                { name: 'Flutter', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg' },
-                { name: 'Azure DevOps', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/azuredevops/azuredevops-original.svg' },
-                { name: 'Git', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg' },
-                { name: 'Express', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg' },
-                { name: 'React', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg' }
+                { name: 'Dart', icon: `${DEVICON}/dart/dart-original.svg` },
+                { name: 'Flutter', icon: `${DEVICON}/flutter/flutter-original.svg` },
+                { name: 'TypeScript', icon: `${DEVICON}/typescript/typescript-original.svg` },
+                { name: 'Express', icon: `${DEVICON}/express/express-original.svg` },
+                { name: 'React', icon: `${DEVICON}/react/react-original.svg` },
+                { name: 'MySQL', icon: `${DEVICON}/mysql/mysql-original.svg` }
             ]
         },
         {
             company: 'ThreeCode',
-            role: 'Software Developer',
-            date: 'abr. 2024 - oct. 2024',
-            description: 'Desarrollo de aplicaciones móviles utilizando Flutter y tecnologías nativas (Kotlin y Swift), integrando servicios externos y arquitecturas backend. Implementación de APIs y procesos de automatización de datos mediante Node.js y Spring Boot.',
+            role: { es: 'Software Developer', en: 'Software Developer' },
+            date: { es: 'abr. 2024 - oct. 2024', en: 'Apr 2024 - Oct 2024' },
+            description: {
+                es: 'Desarrollo de aplicaciones móviles utilizando Flutter y tecnologías nativas (Kotlin y Swift), integrando servicios externos y arquitecturas backend. Implementación de APIs y procesos de automatización de datos mediante Node.js y Spring Boot.',
+                en: 'Development of mobile applications using Flutter and native technologies (Kotlin and Swift), integrating external services and backend architectures. Implementation of APIs and data automation processes using Node.js and Spring Boot.',
+            },
             technologies: [
-                { name: 'Flutter', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg' },
-                { name: 'Kotlin', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg' },
-                { name: 'Swift', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg' },
-                { name: 'React Native', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg' },
-                { name: 'Node.js', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg' },
-                { name: 'Spring Boot', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg' },
-                { name: 'Firebase', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg' },
-                { name: 'MongoDB', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg' },
-                { name: 'PostgreSQL', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg' }
+                { name: 'Flutter', icon: `${DEVICON}/flutter/flutter-original.svg` },
+                { name: 'Kotlin', icon: `${DEVICON}/kotlin/kotlin-original.svg` },
+                { name: 'Swift', icon: `${DEVICON}/swift/swift-original.svg` },
+                { name: 'React Native', icon: `${DEVICON}/react/react-original.svg` },
+                { name: 'Node.js', icon: `${DEVICON}/nodejs/nodejs-original.svg` },
+                { name: 'Spring Boot', icon: `${DEVICON}/spring/spring-original.svg` },
+                { name: 'Firebase', icon: `${DEVICON}/firebase/firebase-original.svg` },
+                { name: 'MongoDB', icon: `${DEVICON}/mongodb/mongodb-original.svg` },
+                { name: 'PostgreSQL', icon: `${DEVICON}/postgresql/postgresql-original.svg` }
             ],
         },
         {
             company: 'SINERGY',
-            role: 'Software Developer',
-            date: 'feb. 2024 - sept. 2024',
-            description:'Desarrollador principal en aplicación móvil para gestión de proyectos, utilizando Flutter y desarrollo nativo en Kotlin y Swift. Integración con servicios backend desarrollados en Node.js y C#, asegurando rendimiento, estabilidad y escalabilidad.',
+            role: { es: 'Software Developer', en: 'Software Developer' },
+            date: { es: 'feb. 2024 - sept. 2024', en: 'Feb 2024 - Sep 2024' },
+            description: {
+                es: 'Desarrollador principal en aplicación móvil para gestión de proyectos, utilizando Flutter y desarrollo nativo en Kotlin y Swift. Integración con servicios backend desarrollados en Node.js y C#, asegurando rendimiento, estabilidad y escalabilidad.',
+                en: 'Lead developer on a mobile project management app, using Flutter and native development in Kotlin and Swift. Integration with backend services built in Node.js and C#, ensuring performance, stability and scalability.',
+            },
             technologies: [
-                { name: 'Flutter', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg' },
-                { name: 'Kotlin', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg' },
-                { name: 'Swift', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg' },
-                { name: 'Node.js', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg' },
-                { name: 'C#', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg' },
-                { name: 'Firebase', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg' }
+                { name: 'Flutter', icon: `${DEVICON}/flutter/flutter-original.svg` },
+                { name: 'Kotlin', icon: `${DEVICON}/kotlin/kotlin-original.svg` },
+                { name: 'Swift', icon: `${DEVICON}/swift/swift-original.svg` },
+                { name: 'Node.js', icon: `${DEVICON}/nodejs/nodejs-original.svg` },
+                { name: 'C#', icon: `${DEVICON}/csharp/csharp-original.svg` },
+                { name: 'Firebase', icon: `${DEVICON}/firebase/firebase-original.svg` }
             ],
         },
         {
             company: 'Integra Comunicaciones',
-            role: 'Software Developer',
-            date: 'sept. 2023 - may. 2024',
-            description: 'Desarrollo de aplicación móvil para la veeduría del Río Dagua, implementando soluciones en Flutter y complementando con módulos nativos. Integración con backend en Node.js para gestión de reportes y visualización de datos.',
+            role: { es: 'Software Developer', en: 'Software Developer' },
+            date: { es: 'sept. 2023 - may. 2024', en: 'Sep 2023 - May 2024' },
+            description: {
+                es: 'Desarrollo de aplicación móvil para la veeduría del Río Dagua, implementando soluciones en Flutter y complementando con módulos nativos. Integración con backend en Node.js para gestión de reportes y visualización de datos.',
+                en: 'Development of a mobile app for monitoring the Dagua River, implementing solutions in Flutter and complementing them with native modules. Integration with a Node.js backend for report management and data visualization.',
+            },
             technologies: [
-                { name: 'Flutter', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg' },
-                { name: 'Kotlin', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg' },
-                { name: 'Swift', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg' },
-                { name: 'Node.js', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg' },
-                { name: 'Google Cloud', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg' }
+                { name: 'Flutter', icon: `${DEVICON}/flutter/flutter-original.svg` },
+                { name: 'Kotlin', icon: `${DEVICON}/kotlin/kotlin-original.svg` },
+                { name: 'Swift', icon: `${DEVICON}/swift/swift-original.svg` },
+                { name: 'Node.js', icon: `${DEVICON}/nodejs/nodejs-original.svg` },
+                { name: 'Google Cloud', icon: `${DEVICON}/googlecloud/googlecloud-original.svg` }
             ]
         },
         {
             company: 'VPRO Soluciones',
-            role: 'Mobile Developer',
-            date: 'oct. 2022 - jun. 2023',
-            description: 'Desarrollo de aplicación móvil para el sistema de servicio de taxis municipales en Tuluá. Implementación de funcionalidades de geolocalización en tiempo real, gestión de usuarios y comunicación con backend.',
+            role: { es: 'Mobile Developer', en: 'Mobile Developer' },
+            date: { es: 'oct. 2022 - jun. 2023', en: 'Oct 2022 - Jun 2023' },
+            description: {
+                es: 'Desarrollo de aplicación móvil para el sistema de servicio de taxis municipales en Tuluá. Implementación de funcionalidades de geolocalización en tiempo real, gestión de usuarios y comunicación con backend.',
+                en: 'Development of a mobile app for the municipal taxi service system in Tuluá. Implementation of real-time geolocation features, user management and backend communication.',
+            },
             technologies: [
-                { name: 'Flutter', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg' },
-                { name: 'Kotlin', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg' },
-                { name: 'Swift', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg' },
-                { name: 'C#', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg' },
-                { name: 'Node.js', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg' },
-                { name: 'MongoDB', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg' }
+                { name: 'Flutter', icon: `${DEVICON}/flutter/flutter-original.svg` },
+                { name: 'Kotlin', icon: `${DEVICON}/kotlin/kotlin-original.svg` },
+                { name: 'Swift', icon: `${DEVICON}/swift/swift-original.svg` },
+                { name: 'C#', icon: `${DEVICON}/csharp/csharp-original.svg` },
+                { name: 'Node.js', icon: `${DEVICON}/nodejs/nodejs-original.svg` },
+                { name: 'MongoDB', icon: `${DEVICON}/mongodb/mongodb-original.svg` }
             ],
         },
         {
             company: 'Integra Comunicaciones',
-            role: 'Mobile Developer',
-            date: 'feb. 2022 - ago. 2022',
-            description: 'Desarrollo de aplicación móvil para Univalle Estéreo utilizando Flutter. Implementación de backend con Node.js para transmisión y gestión de contenido en tiempo real.',
+            role: { es: 'Mobile Developer', en: 'Mobile Developer' },
+            date: { es: 'feb. 2022 - ago. 2022', en: 'Feb 2022 - Aug 2022' },
+            description: {
+                es: 'Desarrollo de aplicación móvil para Univalle Estéreo utilizando Flutter. Implementación de backend con Node.js para transmisión y gestión de contenido en tiempo real.',
+                en: 'Development of a mobile app for Univalle Estéreo using Flutter. Implementation of a Node.js backend for real-time streaming and content management.',
+            },
             technologies: [
-                { name: 'Flutter', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg' },
-                { name: 'Node.js', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg' },
-                { name: 'Express', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg' }
+                { name: 'Flutter', icon: `${DEVICON}/flutter/flutter-original.svg` },
+                { name: 'Node.js', icon: `${DEVICON}/nodejs/nodejs-original.svg` },
+                { name: 'Express', icon: `${DEVICON}/express/express-original.svg` }
             ]
         },
         {
             company: 'Team Dream',
-            role: 'Soporte técnico',
-            date: 'abr. 2020 - dic. 2021',
-            description: 'Soporte técnico, desarrollo y mantenimiento de sitios web. Extensión de plugins en WordPress y desarrollo backend en PHP, incluyendo gestión de bases de datos y optimización de rendimiento.',
+            role: { es: 'Soporte técnico', en: 'Technical Support' },
+            date: { es: 'abr. 2020 - dic. 2021', en: 'Apr 2020 - Dec 2021' },
+            description: {
+                es: 'Soporte técnico, desarrollo y mantenimiento de sitios web. Extensión de plugins en WordPress y desarrollo backend en PHP, incluyendo gestión de bases de datos y optimización de rendimiento.',
+                en: 'Technical support, development and maintenance of websites. WordPress plugin extension and PHP backend development, including database management and performance optimization.',
+            },
             technologies: [
-                { name: 'WordPress', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-plain.svg' },
-                { name: 'PHP', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-plain.svg' },
-                { name: 'MySQL', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg' },
-                { name: 'JavaScript', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg' }
+                { name: 'WordPress', icon: `${DEVICON}/wordpress/wordpress-plain.svg` },
+                { name: 'PHP', icon: `${DEVICON}/php/php-plain.svg` },
+                { name: 'MySQL', icon: `${DEVICON}/mysql/mysql-original.svg` },
+                { name: 'JavaScript', icon: `${DEVICON}/javascript/javascript-original.svg` }
             ],
         }
     ],
+
+    tools: [
+        { name: 'Git', icon: `${DEVICON}/git/git-original.svg` },
+        { name: 'GitHub', icon: `${DEVICON}/github/github-original.svg` },
+        { name: 'Docker', icon: `${DEVICON}/docker/docker-original.svg` },
+        { name: 'Azure DevOps', icon: `${DEVICON}/azuredevops/azuredevops-original.svg` },
+        { name: 'GitHub Actions', icon: `${DEVICON}/githubactions/githubactions-original.svg` },
+        { name: 'Postman', icon: `${DEVICON}/postman/postman-original.svg` },
+        { name: 'Claude Code', icon: 'https://cdn.simpleicons.org/claude/D97757' },
+        { name: 'Android Studio', icon: `${DEVICON}/androidstudio/androidstudio-original.svg` },
+        { name: 'Xcode', icon: `${DEVICON}/xcode/xcode-original.svg` },
+    ],
+
+    packages: [
+        {
+            name: 'layer_canvas',
+            description: {
+                es: 'Motor de composición 2D de alto rendimiento para Dart y Flutter. Renderiza capas tipadas (rectángulos, paths, texto, imágenes y grupos) a PNG, BMP o QOI a velocidad nativa usando Blend2D a través de FFI, compilado como Dart Native Asset. Núcleo 100% Dart puro, sin dependencia de dart:ui, por lo que también corre en scripts o servidores.',
+                en: 'High-performance 2D compositing engine for Dart and Flutter. Renders typed layers (rectangles, paths, text, images and groups) to PNG, BMP or QOI at native speed using Blend2D via FFI, compiled as a Dart Native Asset. Pure Dart core with no dart:ui dependency, so it also runs in plain scripts or servers.',
+            },
+            platforms: ['Android', 'iOS', 'macOS', 'Linux', 'Windows'],
+            license: 'MIT',
+            technologies: [
+                { name: 'Dart', icon: `${DEVICON}/dart/dart-original.svg` },
+                { name: 'C', icon: `${DEVICON}/c/c-original.svg` },
+            ],
+            links: [
+                { label: { es: 'pub.dev', en: 'pub.dev' }, url: 'https://pub.dev/packages/layer_canvas', icon: DART_ICON },
+                { label: { es: 'Código', en: 'Code' }, url: 'https://github.com/code3743/layer_canvas', icon: GITHUB_ICON },
+            ],
+        },
+        {
+            name: 'layer_canvas_flutter',
+            description: {
+                es: 'Widgets y adaptadores de Flutter para layer_canvas: integra el motor de renderizado 2D directamente en el árbol de widgets, permitiendo previsualizar y exportar escenas compuestas por capas sin salir de Flutter.',
+                en: 'Flutter widgets and adapters for layer_canvas: integrates the 2D rendering engine directly into the widget tree, enabling preview and export of layer-composed scenes without leaving Flutter.',
+            },
+            platforms: ['Android', 'iOS', 'macOS', 'Linux', 'Windows'],
+            license: 'MIT',
+            technologies: [
+                { name: 'Dart', icon: `${DEVICON}/dart/dart-original.svg` },
+                { name: 'Flutter', icon: `${DEVICON}/flutter/flutter-original.svg` },
+            ],
+            links: [
+                { label: { es: 'pub.dev', en: 'pub.dev' }, url: 'https://pub.dev/packages/layer_canvas_flutter', icon: DART_ICON },
+                { label: { es: 'Código', en: 'Code' }, url: 'https://github.com/code3743/layer_canvas_flutter', icon: GITHUB_ICON },
+            ],
+        },
+    ],
+
     projects: [
         {
-            name: "Univalle App",
-            description: "Univalle App es una aplicación móvil para estudiantes de la Universidad del Valle (Colombia) que ofrece servicios esenciales del sistema SIRA, permitiendo acceder a diversas funciones desde un solo lugar.",
-            image: "/univalle_app_project.webp",
+            name: 'Univalle App',
+            description: {
+                es: 'Aplicación móvil para estudiantes de la Universidad del Valle (Colombia) que ofrece los servicios esenciales del sistema SIRA, permitiendo acceder a diversas funciones desde un solo lugar.',
+                en: 'Mobile application for students of Universidad del Valle (Colombia) that offers the essential services of the SIRA system, giving access to multiple functions from a single place.',
+            },
+            image: '/univalle_app_project.webp',
             technologies: [
-                {
-                    name: 'Flutter',
-                    icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg'
-                },
-                {
-                    name: 'Node.js',
-                    icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg'
-                }
+                { name: 'Flutter', icon: `${DEVICON}/flutter/flutter-original.svg` },
+                { name: 'Node.js', icon: `${DEVICON}/nodejs/nodejs-original.svg` }
             ],
-            code: 'https://github.com/code3743/univalle_app'
+            links: [
+                { label: { es: 'Código', en: 'Code' }, url: 'https://github.com/code3743/univalle_app', icon: GITHUB_ICON },
+            ],
         },
         {
-            name: "Social Scraper",
-            description: "Social Scraper es una aplicación de consola Node.js que aprovecha Playwright para extraer datos de varias plataformas de redes sociales.",
-            image: "/social_scraper_project.webp",
+            name: 'Glassdoor Univalle',
+            description: {
+                es: 'Plataforma web que permite a los estudiantes de la Universidad del Valle (Colombia) compartir sus experiencias con los docentes y calificarlos.',
+                en: 'Web platform that lets Universidad del Valle (Colombia) students share their experiences with professors and rate them.',
+            },
+            image: '/glassdoor_univalle_project.webp',
             technologies: [
-                {
-                    name: 'Node.js',
-                    icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg'
-                },
-                {
-                    name: 'Playwright',
-                    icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg'
-                }
+                { name: 'Astro', icon: `${DEVICON}/astro/astro-original.svg` },
+                { name: 'PostgreSQL', icon: `${DEVICON}/postgresql/postgresql-original.svg` },
+                { name: 'Docker', icon: `${DEVICON}/docker/docker-original.svg` }
             ],
-            code: 'https://github.com/code3743/social-scraper'
+            links: [
+                { label: { es: 'Código', en: 'Code' }, url: 'https://github.com/code3743/glassdoor-univalle', icon: GITHUB_ICON },
+            ],
         },
         {
-            name: "Glassdoor Univalle",
-            description: "Glassdoor Univalle es una plataforma web que permite a los estudiantes de la Universidad del Valle (Colombia) compartir sus experiencias con los docentes y calificarlos.",
-            image: "/glassdoor_univalle_project.webp",
+            name: 'Social Scraper',
+            description: {
+                es: 'Aplicación de consola en Node.js que aprovecha Playwright para extraer datos de varias plataformas de redes sociales.',
+                en: 'Node.js console application that leverages Playwright to scrape data from various social media platforms.',
+            },
+            image: '/social_scraper_project.webp',
             technologies: [
-                {
-                    name: 'Astro',
-                    icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/astro/astro-original.svg'
-                },
-                {
-                    name: 'PostgreSQL',
-                    icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg'
-                },
-                {
-                    name: 'Docker',
-                    icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg'
-                }
+                { name: 'Node.js', icon: `${DEVICON}/nodejs/nodejs-original.svg` },
+                { name: 'Playwright', icon: `${DEVICON}/playwright/playwright-original.svg` }
             ],
-            code: 'https://github.com/code3743/glassdoor-univalle'
+            links: [
+                { label: { es: 'Código', en: 'Code' }, url: 'https://github.com/code3743/social-scraper', icon: GITHUB_ICON },
+            ],
         }
     ]
+}
+
+export function getCurriculum(lang: Lang) {
+    const localize = <T>(value: Localized<T>): T => value[lang];
+
+    return {
+        name: curriculum.name,
+        seo: localize(curriculum.seo),
+        description: localize(curriculum.description),
+        socialMedia: curriculum.socialMedia,
+        photo: curriculum.photo,
+        experiences: curriculum.experiences.map((experience) => ({
+            company: experience.company,
+            role: localize(experience.role),
+            date: localize(experience.date),
+            description: localize(experience.description),
+            technologies: experience.technologies,
+            url: experience.url,
+        })),
+        tools: curriculum.tools,
+        packages: curriculum.packages.map((pkg) => ({
+            name: pkg.name,
+            description: localize(pkg.description),
+            platforms: pkg.platforms,
+            license: pkg.license,
+            technologies: pkg.technologies,
+            links: pkg.links.map((link) => ({ label: localize(link.label), url: link.url, icon: link.icon })),
+        })),
+        projects: curriculum.projects.map((project) => ({
+            name: project.name,
+            description: localize(project.description),
+            image: project.image,
+            technologies: project.technologies,
+            links: project.links.map((link) => ({ label: localize(link.label), url: link.url, icon: link.icon })),
+        })),
+    };
 }
 
 export default curriculum;
