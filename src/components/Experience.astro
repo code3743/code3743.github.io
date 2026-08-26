@@ -1,16 +1,18 @@
 ---
 interface Props {
-    experiences: Experience[]
+	lang: Lang;
+	experiences: ResolvedExperience[];
 }
-import ExperienceItem from './ExperienceItem.astro'
-const { experiences } = Astro.props
+import ExperienceItem from './ExperienceItem.astro';
+import SectionHeading from './SectionHeading.astro';
+import { useTranslations } from '../i18n/ui';
+const { lang, experiences } = Astro.props;
+const t = useTranslations(lang);
 ---
 
-<section class="mt-16">
-    <h2 class="text-left font-bold text-lg">Experiencia laboral</h2>
-    {
-        experiences.map((experience) => (
-            <ExperienceItem {experience} />
-        ))
-    }
+<section aria-labelledby="experience-heading">
+	<SectionHeading index="01" title={t('experience.title')} id="experience-heading" />
+	<ol class="mt-12 border-t border-border">
+		{experiences.map((experience) => <ExperienceItem {lang} {experience} />)}
+	</ol>
 </section>

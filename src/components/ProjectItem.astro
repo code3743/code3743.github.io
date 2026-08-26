@@ -1,47 +1,66 @@
 ---
 interface Props {
-    project: Project
+	project: ResolvedProject;
 }
-const { project }  = Astro.props;
+const { project } = Astro.props;
 ---
-<article class="flex flex-col space-x-0 space-y-8 group md:flex-row md:space-x-8 md:space-y-0 mt-6 items-center">
-<div class="w-full md:w-1/2">
-    <div class="relative flex flex-col items-center col-span-6 row-span-5 gap-8 transition duration-500 ease-in-out transform shadow-xl overflow-clip rounded-xl sm:rounded-xl md:group-hover:-translate-y-1 md:group-hover:shadow-2xl lg:border lg:border-gray-800 lg:hover:border-gray-700 lg:hover:bg-gray-800/50">
-      <img alt="Imagen descriptiva del proyecto" class="object-cover object-top w-full h-56 transition duration-500 sm:h-full md:scale-110 md:group-hover:scale-105" loading="lazy" src={project.image} />
-    </div>
-</div>
 
-  <div class="w-full md:w-1/2 md:max-w-lg">
-    <h3 class="text-xl font-bold text-gray-80">
-      {project.name}
-    </h3>
-    <p class="mt-2  text-sm text-gray-700">{project.description}</p>
-    <div class="flex mt-2 justify-center items-center">
-        <ul class="flex flex-wrap justify-center">
-          {
-            project.technologies.map((technologies) => (
-              <li class="w-6 h-6 m-1">
-                <img
-                  src={technologies.icon}
-                  alt={technologies.name}
-                  width="24"
-                  height="24"
-                  loading="lazy"
-                  class="hover:scale-105"
-                />
-              </li>
-            ))
-          }
-        </ul>
-        <a
-        href={project.code}
-        target="_blank"
-        class="ml-auto mt-4 text-gray-900 bg-white hover:bg-gray-100 border border-gray-200 focus:ring-4 focus:outline-none focus:ring-gray-100 font-medium rounded-lg text-sm p-2 text-center inline-flex items-center  me-2 mb-2"
-      >
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" loading="lazy"  alt="Icono github" class="mr-4 w-5 h-5">
-        Código
-      </a>
-      </div>
-  </div>
+<article class="group" data-reveal>
+	<div class="overflow-hidden rounded-2xl border border-border">
+		{
+			project.image ? (
+				<img
+					src={project.image}
+					alt={project.name}
+					width="1200"
+					height="675"
+					loading="lazy"
+					class="w-full h-64 md:h-[26rem] object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+				/>
+			) : (
+				<div class="flex flex-col items-center justify-center gap-4 w-full h-64 md:h-[26rem] bg-paper-raised p-6">
+					<span class="font-display text-2xl text-center">{project.name}</span>
+					<ul class="flex flex-wrap justify-center gap-3">
+						{project.technologies.map((technology) => (
+							<li class="h-6 w-6">
+								<img src={technology.icon} alt={technology.name} width="24" height="24" loading="lazy" />
+							</li>
+						))}
+					</ul>
+				</div>
+			)
+		}
+	</div>
 
+	<div class="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mt-6">
+		<div class="max-w-2xl">
+			<h3 class="font-display text-2xl">{project.name}</h3>
+			<p class="mt-2 text-sm md:text-base text-ink/80 leading-relaxed">{project.description}</p>
+			<ul class="flex flex-wrap gap-2 mt-4">
+				{
+					project.technologies.map((technology) => (
+						<li class="h-6 w-6">
+							<img src={technology.icon} alt={technology.name} width="24" height="24" loading="lazy" />
+						</li>
+					))
+				}
+			</ul>
+		</div>
+
+		<div class="flex flex-wrap gap-4 shrink-0">
+			{
+				project.links.map((link) => (
+					<a
+						href={link.url}
+						target="_blank"
+						rel="noreferrer"
+						class="inline-flex items-center gap-2 text-sm text-accent hover:underline underline-offset-4"
+					>
+						<img src={link.icon} loading="lazy" alt="" class="h-4 w-4" />
+						{link.label}
+					</a>
+				))
+			}
+		</div>
+	</div>
 </article>

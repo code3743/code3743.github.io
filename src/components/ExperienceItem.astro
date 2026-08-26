@@ -1,43 +1,53 @@
 ---
+import { useTranslations } from '../i18n/ui';
+
 interface Props {
-  experience: Experience;
+	lang: Lang;
+	experience: ResolvedExperience;
 }
-const { experience } = Astro.props;
+const { lang, experience } = Astro.props;
+const t = useTranslations(lang);
 ---
 
-<article class="text-left mt-6 sm:ml-5">
-  <h3 class="font-bold text-base">{experience.role}</h3>
-  <p class="text-sm">{experience.company}</p>
-  <p class="text-xs text-gray-500">{experience.date}</p>
-  <p class="text-sm mt-1 text-gray-700">{experience.description}</p>
+<li class="border-b border-border py-8 md:py-10" data-reveal>
+	<div class="flex flex-col md:flex-row md:gap-12">
+		<div class="md:w-56 shrink-0">
+			<p class="font-display text-lg">{experience.role}</p>
+			<p class="text-sm text-muted mt-1">{experience.company}</p>
+			<p class="text-xs text-muted mt-1 tracking-wide">{experience.date}</p>
+		</div>
 
-  <div class="flex my-1">
-    <ul class="flex flex-wrap justify-center">
-      {
-        experience.technologies.map((technologies) => (
-          <li class="w-6 h-6 m-1">
-            <img
-              width="24"
-              height="24"
-              src={technologies.icon}
-              alt={technologies.name}
-              loading="lazy"
-              class="hover:scale-105"
-            />
-          </li>
-        ))
-      }
-    </ul>
-  </div>
-  {
-    experience.url && (
-      <a
-        href={experience.url}
-        target="_blank"
-        class="mt-4 text-gray-900 bg-white hover:bg-gray-100 border border-gray-200 focus:ring-4 focus:outline-none focus:ring-gray-100 font-medium rounded-lg text-sm px-5 py-2 text-center inline-flex items-center  me-2 mb-2"
-      >
-        Visitar
-      </a>
-    )
-  }
-</article>
+		<div class="mt-4 md:mt-0 max-w-2xl">
+			<p class="text-sm md:text-base text-ink/80 leading-relaxed">{experience.description}</p>
+
+			<ul class="flex flex-wrap gap-2 mt-4">
+				{
+					experience.technologies.map((technology) => (
+						<li class="h-6 w-6">
+							<img
+								src={technology.icon}
+								alt={technology.name}
+								width="24"
+								height="24"
+								loading="lazy"
+							/>
+						</li>
+					))
+				}
+			</ul>
+
+			{
+				experience.url && (
+					<a
+						href={experience.url}
+						target="_blank"
+						rel="noreferrer"
+						class="inline-flex items-center gap-1 mt-4 text-sm text-accent hover:underline underline-offset-4"
+					>
+						{t('experience.visit')} →
+					</a>
+				)
+			}
+		</div>
+	</div>
+</li>

@@ -1,0 +1,25 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import { useTranslations } from '../i18n/ui';
+
+interface Props {
+	lang: Lang;
+	tools: Technologies[];
+}
+const { lang, tools } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<section aria-labelledby="tools-heading">
+	<SectionHeading index="02" title={t('tools.title')} id="tools-heading" />
+	<ul class="flex flex-wrap gap-3 mt-10" data-reveal>
+		{
+			tools.map((tool) => (
+				<li class="flex items-center gap-2 px-4 py-2 rounded-full border border-border text-sm text-ink/80">
+					<img src={tool.icon} alt={tool.name} width="18" height="18" loading="lazy" />
+					{tool.name}
+				</li>
+			))
+		}
+	</ul>
+</section>

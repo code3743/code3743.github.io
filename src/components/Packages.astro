@@ -1,0 +1,19 @@
+---
+import PackageItem from './PackageItem.astro';
+import SectionHeading from './SectionHeading.astro';
+import { useTranslations } from '../i18n/ui';
+
+interface Props {
+	lang: Lang;
+	packages: ResolvedPackage[];
+}
+const { lang, packages } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<section aria-labelledby="packages-heading">
+	<SectionHeading index="03" title={t('packages.title')} id="packages-heading" />
+	<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
+		{packages.map((pkg) => <PackageItem {lang} {pkg} />)}
+	</div>
+</section>

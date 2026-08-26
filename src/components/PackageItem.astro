@@ -1,0 +1,51 @@
+---
+import { useTranslations } from '../i18n/ui';
+
+interface Props {
+	lang: Lang;
+	pkg: ResolvedPackage;
+}
+const { lang, pkg } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<article
+	class="flex flex-col p-6 rounded-2xl border border-border transition-colors duration-300 hover:border-accent/40"
+	data-reveal
+>
+	<h3 class="font-display text-xl">{pkg.name}</h3>
+	<p class="mt-2 text-sm text-ink/80 leading-relaxed">{pkg.description}</p>
+
+	<ul class="flex flex-wrap gap-2 mt-4">
+		{
+			pkg.technologies.map((technology) => (
+				<li class="h-6 w-6">
+					<img src={technology.icon} alt={technology.name} width="24" height="24" loading="lazy" />
+				</li>
+			))
+		}
+	</ul>
+
+	<p class="mt-4 text-xs text-muted">
+		<span class="font-medium text-ink/70">{t('packages.platforms')}:</span> {pkg.platforms.join(', ')}
+	</p>
+	<p class="text-xs text-muted">
+		<span class="font-medium text-ink/70">{t('packages.license')}:</span> {pkg.license}
+	</p>
+
+	<div class="flex flex-wrap gap-4 mt-auto pt-5">
+		{
+			pkg.links.map((link) => (
+				<a
+					href={link.url}
+					target="_blank"
+					rel="noreferrer"
+					class="inline-flex items-center gap-2 text-sm text-accent hover:underline underline-offset-4"
+				>
+					<img src={link.icon} loading="lazy" alt="" class="h-4 w-4" />
+					{link.label}
+				</a>
+			))
+		}
+	</div>
+</article>

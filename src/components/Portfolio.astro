@@ -1,0 +1,50 @@
+---
+import { getCurriculum } from '../data/curriculum.ts';
+import Layout from '../layouts/Layout.astro';
+import Experience from './Experience.astro';
+import Header from './Header.astro';
+import Tools from './Tools.astro';
+import Packages from './Packages.astro';
+import Projects from './Projects.astro';
+import Flooter from './Flooter.astro';
+
+interface Props {
+	lang: Lang;
+}
+const { lang } = Astro.props;
+const { name, seo, description: bio, experiences, tools, photo, packages, projects, socialMedia } =
+	getCurriculum(lang);
+
+const email = socialMedia.find((item) => item.url.startsWith('mailto:'))?.url.replace('mailto:', '');
+const sameAs = socialMedia.filter((item) => item.url.startsWith('http')).map((item) => item.url);
+
+const personSchema = {
+	'@context': 'https://schema.org',
+	'@type': 'Person',
+	name,
+	description: bio.replace(/\*/g, ''),
+	image: photo,
+	url: Astro.site?.toString(),
+	email,
+	sameAs,
+};
+---
+
+<Layout
+	{lang}
+	title={seo.title}
+	description={seo.description}
+	author={name}
+	keywords={seo.keywords}
+	image={photo}
+>
+	<script type="application/ld+json" set:html={JSON.stringify(personSchema)} is:inline />
+	<Header {lang} {name} description={bio} {photo} {socialMedia} />
+	<main class="mx-auto max-w-5xl px-6 flex flex-col gap-24 md:gap-32 pb-32">
+		<Experience {lang} {experiences} />
+		<Tools {lang} {tools} />
+		<Packages {lang} {packages} />
+		<Projects {lang} {projects} />
+	</main>
+	<Flooter {lang} />
+</Layout>

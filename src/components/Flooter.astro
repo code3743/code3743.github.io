@@ -1,20 +1,27 @@
+---
+import { useTranslations } from '../i18n/ui';
 
-<footer>
-    <p class="text-center text-gray-600 text-sm mt-8 text-wrap">
-      Por <a href="https://github.com/code3743" target="_blank">code3743</a> | Inspirado en el trabajo de <a href="https://midu.dev/" target="_blank">midudev</a>
-    </p>
+interface Props {
+	lang: Lang;
+}
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<footer class="border-t border-border">
+	<p class="max-w-5xl mx-auto px-6 py-8 text-center text-sm text-muted">
+		{t('footer.by')} <a href="https://github.com/code3743" target="_blank" rel="noreferrer">code3743</a>
+		| {t('footer.inspired')} <a href="https://midu.dev/" target="_blank" rel="noreferrer">midudev</a>
+	</p>
 </footer>
 
 <style>
-    footer {
-        padding: 1rem;
-        background-color: #f9fafb;
-    }
-    footer a {
-        color: #3b82f6;
-        font-weight: 700;
-    }
-    footer a:hover {
-        text-decoration: underline;
-    }
+	footer a {
+		color: var(--color-accent);
+		font-weight: 500;
+	}
+	footer a:hover {
+		text-decoration: underline;
+		text-underline-offset: 4px;
+	}
 </style>
