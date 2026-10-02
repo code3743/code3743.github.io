@@ -212,13 +212,13 @@ const curriculum: Curriculum = {
         {
             name: 'Univalle App',
             description: {
-                es: 'Aplicación móvil para estudiantes de la Universidad del Valle (Colombia) que ofrece los servicios esenciales del sistema SIRA, permitiendo acceder a diversas funciones desde un solo lugar.',
-                en: 'Mobile application for students of Universidad del Valle (Colombia) that offers the essential services of the SIRA system, giving access to multiple functions from a single place.',
+                es: 'App móvil no oficial para estudiantes de la Universidad del Valle (Colombia) que reúne en una sola interfaz notas, horario, tabulado, currículo, carné digital, restaurante universitario y biblioteca. Se conecta a SIRA y a otros servicios de la universidad y los traduce a una experiencia móvil simple, con MVVM y Clean Architecture. Disponible en Google Play.',
+                en: 'Unofficial mobile app for Universidad del Valle (Colombia) students that brings grades, schedule, tuition statement, curriculum, digital ID, university cafeteria and library together in a single interface. It connects to SIRA and other university services and turns them into a simple mobile experience, built with MVVM and Clean Architecture. Available on Google Play.',
             },
             image: '/univalle_app_project.webp',
             technologies: [
-                { name: 'Flutter', icon: `${DEVICON}/flutter/flutter-original.svg` },
-                { name: 'Node.js', icon: `${DEVICON}/nodejs/nodejs-original.svg` }
+                { name: 'Dart', icon: `${DEVICON}/dart/dart-original.svg` },
+                { name: 'Flutter', icon: `${DEVICON}/flutter/flutter-original.svg` }
             ],
             links: [
                 { label: { es: 'Código', en: 'Code' }, url: 'https://github.com/code3743/univalle_app', icon: GITHUB_ICON },
