@@ -38,7 +38,7 @@ const curriculum: Curriculum = {
         }
     ],
 
-    photo: 'https://avatars.githubusercontent.com/u/102370043?v=4',
+    photo: '/profile.webp',
 
     experiences: [
         {
@@ -225,19 +225,23 @@ const curriculum: Curriculum = {
             ],
         },
         {
-            name: 'Glassdoor Univalle',
+            name: 'Univalle API',
             description: {
-                es: 'Plataforma web que permite a los estudiantes de la Universidad del Valle (Colombia) compartir sus experiencias con los docentes y calificarlos.',
-                en: 'Web platform that lets Universidad del Valle (Colombia) students share their experiences with professors and rate them.',
+                es: 'Monorepo de la plataforma de Univalle App: API REST con Express, Prisma y PostgreSQL, panel de administración en React para gestionar módulos, configuración, versiones y anuncios, y landing pública en Astro con la política de privacidad.',
+                en: 'Monorepo for the Univalle App platform: REST API built with Express, Prisma and PostgreSQL, a React admin panel to manage modules, configuration, versions and announcements, and a public Astro landing page with the privacy policy.',
             },
-            image: '/glassdoor_univalle_project.webp',
+            image: '/univalle_api_project.webp',
             technologies: [
-                { name: 'Astro', icon: `${DEVICON}/astro/astro-original.svg` },
+                { name: 'TypeScript', icon: `${DEVICON}/typescript/typescript-original.svg` },
+                { name: 'Express', icon: `${DEVICON}/express/express-original.svg` },
+                { name: 'Prisma', icon: `${DEVICON}/prisma/prisma-original.svg` },
                 { name: 'PostgreSQL', icon: `${DEVICON}/postgresql/postgresql-original.svg` },
+                { name: 'React', icon: `${DEVICON}/react/react-original.svg` },
+                { name: 'Astro', icon: `${DEVICON}/astro/astro-original.svg` },
                 { name: 'Docker', icon: `${DEVICON}/docker/docker-original.svg` }
             ],
             links: [
-                { label: { es: 'Código', en: 'Code' }, url: 'https://github.com/code3743/glassdoor-univalle', icon: GITHUB_ICON },
+                { label: { es: 'Código', en: 'Code' }, url: 'https://github.com/code3743/univalle-api', icon: GITHUB_ICON },
             ],
         },
         {
