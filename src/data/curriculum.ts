@@ -44,7 +44,7 @@ const curriculum: Curriculum = {
         {
             company: 'inteia',
             role: { es: 'Mobile Developer', en: 'Mobile Developer' },
-            date: { es: 'nov. 2024 - actualidad', en: 'Nov 2024 - Present' },
+            date: { es: 'nov. 2024 - nov. 2026', en: 'Nov 2024 - Nov 2026' },
             description: {
                 es: 'Desarrollo de aplicaciones móviles enfocadas en integración de servicios, geolocalización y arquitecturas escalables. Participación activa en refactorización de código, optimización de rendimiento y mejora continua de la calidad del software.',
                 en: 'Development of mobile applications focused on service integration, geolocation and scalable architectures. Active participation in code refactoring, performance optimization and continuous software quality improvement.',
