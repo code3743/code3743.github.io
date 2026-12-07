@@ -42,6 +42,21 @@ const curriculum: Curriculum = {
 
     experiences: [
         {
+            company: 'XM S.A. E.S.P.',
+            role: { es: 'Desarrollador de Software', en: 'Software Developer' },
+            date: { es: 'dic. 2026 - actualidad', en: 'Dec 2026 - Present' },
+            description: {
+                es: 'Desarrollo full stack de aplicaciones web y servicios backend con Node.js, TypeScript y React, con persistencia en MySQL. Participación en el diseño e implementación de APIs, interfaces de usuario y mejora continua de la calidad del software.',
+                en: 'Full stack development of web applications and backend services with Node.js, TypeScript and React, backed by MySQL. Involved in API design and implementation, user interfaces and continuous software quality improvement.',
+            },
+            technologies: [
+                { name: 'Node.js', icon: `${DEVICON}/nodejs/nodejs-original.svg` },
+                { name: 'TypeScript', icon: `${DEVICON}/typescript/typescript-original.svg` },
+                { name: 'React', icon: `${DEVICON}/react/react-original.svg` },
+                { name: 'MySQL', icon: `${DEVICON}/mysql/mysql-original.svg` }
+            ]
+        },
+        {
             company: 'inteia',
             role: { es: 'Mobile Developer', en: 'Mobile Developer' },
             date: { es: 'nov. 2024 - nov. 2026', en: 'Nov 2024 - Nov 2026' },
