@@ -95,7 +95,7 @@ const curriculum: Curriculum = {
         },
         {
             company: 'SINERGY',
-            role: { es: 'Software Developer', en: 'Software Developer' },
+            role: { es: 'Mobile Developer', en: 'Mobile Developer' },
             date: { es: 'feb. 2024 - sept. 2024', en: 'Feb 2024 - Sep 2024' },
             description: {
                 es: 'Desarrollador principal en aplicación móvil para gestión de proyectos, utilizando Flutter y desarrollo nativo en Kotlin y Swift. Integración con servicios backend desarrollados en Node.js y C#, asegurando rendimiento, estabilidad y escalabilidad.',
@@ -112,7 +112,7 @@ const curriculum: Curriculum = {
         },
         {
             company: 'Integra Comunicaciones',
-            role: { es: 'Software Developer', en: 'Software Developer' },
+            role: { es: 'Mobile Developer', en: 'Mobile Developer' },
             date: { es: 'sept. 2023 - may. 2024', en: 'Sep 2023 - May 2024' },
             description: {
                 es: 'Desarrollo de aplicación móvil para la veeduría del Río Dagua, implementando soluciones en Flutter y complementando con módulos nativos. Integración con backend en Node.js para gestión de reportes y visualización de datos.',
@@ -156,21 +156,6 @@ const curriculum: Curriculum = {
                 { name: 'Node.js', icon: `${DEVICON}/nodejs/nodejs-original.svg` },
                 { name: 'Express', icon: `${DEVICON}/express/express-original.svg` }
             ]
-        },
-        {
-            company: 'Team Dream',
-            role: { es: 'Soporte técnico', en: 'Technical Support' },
-            date: { es: 'abr. 2020 - dic. 2021', en: 'Apr 2020 - Dec 2021' },
-            description: {
-                es: 'Soporte técnico, desarrollo y mantenimiento de sitios web. Extensión de plugins en WordPress y desarrollo backend en PHP, incluyendo gestión de bases de datos y optimización de rendimiento.',
-                en: 'Technical support, development and maintenance of websites. WordPress plugin extension and PHP backend development, including database management and performance optimization.',
-            },
-            technologies: [
-                { name: 'WordPress', icon: `${DEVICON}/wordpress/wordpress-plain.svg` },
-                { name: 'PHP', icon: `${DEVICON}/php/php-plain.svg` },
-                { name: 'MySQL', icon: `${DEVICON}/mysql/mysql-original.svg` },
-                { name: 'JavaScript', icon: `${DEVICON}/javascript/javascript-original.svg` }
-            ],
         }
     ],
 
